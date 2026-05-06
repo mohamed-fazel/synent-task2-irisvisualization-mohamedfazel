@@ -21,6 +21,4 @@ Thumbs.db
 *.tmp
 *.swp
 
-data/*.csv
-
 .matplotlib/
