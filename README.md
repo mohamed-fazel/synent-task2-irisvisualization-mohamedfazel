@@ -58,28 +58,6 @@ All generated visualizations are saved in the `outputs/` folder.
 
 ---
 
-## 📁 Project Structure
-
-iris-visualization-project/
-│
-├── data/
-│ └── IRIS.csv
-│
-├── notebook/
-│ └── iris_visualization.ipynb
-│
-├── outputs/
-│ ├── bar_chart.png
-│ ├── histogram.png
-│ ├── scatter_plot.png
-│ └── pairplot.png
-│
-├── README.md
-└── requirements.txt
-
-
----
-
 ## 🚀 How to Run the Project
 
 1. Clone the repository  
