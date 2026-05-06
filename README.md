@@ -91,10 +91,38 @@ iris-visualization-project/
 
 ---
 
-## 📦 Dataset
+## ⚙️ Approach
 
-- Iris dataset in CSV format  
-- Link: https://www.kaggle.com/datasets/arshid/iris-flower-dataset  
+1. Data Loading and Cleaning  
+   - Loaded dataset using Pandas  
+   - Checked for missing values  
+   - Removed duplicates  
+
+2. Data Visualization  
+   - Bar Chart → Species distribution  
+   - Histogram → Feature distribution  
+   - Scatter Plot → Feature relationships  
+   - Pairplot → Multi-feature comparison  
+
+3. Styling  
+   - Applied custom color palettes  
+   - Improved readability and layout  
+    
+---
+
+## 📦 Dataset Details
+
+- Dataset: Iris Flower Dataset  
+- Total Records: 150  
+- Features:
+  - Sepal Length  
+  - Sepal Width  
+  - Petal Length  
+  - Petal Width  
+- Target Variable:
+  - Species (Setosa, Versicolor, Virginica)  
+
+Source: https://www.kaggle.com/datasets/arshid/iris-flower-dataset
 
 ---
 
@@ -108,4 +136,3 @@ By focusing on the most relevant features, we can simplify complex problems and 
 ## 👤 Author
 
 Mohamed Fazel
-
